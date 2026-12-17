@@ -10,3 +10,14 @@ __pycache__/
 # Local reference media and generated clips
 /inputs/
 /outputs/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+
+# Only project notes and edit lists belong in Git; keep media local.
+/out/**
+!/out/**/
+!/out/**/*.md
