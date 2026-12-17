@@ -1,0 +1,24 @@
+{
+  "skills": {
+    "bailian-gen": {
+      "computedHash": "4fe66333eab981ab9430f25c9368bc3df765411e575756b5573d2e20dd8b6815",
+      "skillPath": "skills/bailian-gen/SKILL.md",
+      "source": "modelstudioai/cli",
+      "sourceType": "github"
+    },
+    "bailian-protocol": {
+      "computedHash": "b69bb7de9074d92315699f4c3431ef30b932b5f919fa0d654faad8b306e8317a",
+      "skillPath": "skills/bailian-protocol/SKILL.md",
+      "source": "modelstudioai/cli",
+      "sourceType": "github"
+    },
+    "happywan-pe": {
+      "computedHash": "e36ac836b55ded08433bc4940651b94a8fd2e04337b338d417ecc1e1f87e15cc",
+      "source": "happywan.cn",
+      "sourceType": "well-known",
+      "sourceUrl": "https://www.happywan.cn/",
+      "wellKnownDigest": "sha256:162d11f65382c87f8992893cebf330e8c02bf3f51ccf34a9bed3a3c72ad63385"
+    }
+  },
+  "version": 2
+}
